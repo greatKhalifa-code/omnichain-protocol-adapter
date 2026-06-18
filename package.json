@@ -1,0 +1,17 @@
+{
+  "name": "omnichain-protocol-sdk",
+  "version": "1.0.0",
+  "description": "An open-source, extensible SDK for cross-chain protocol interactions, optimized for Drips Wave sprints.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "keywords": ["web3", "sdk", "omnichain", "drips-wave"],
+  "author": "Maintainer",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
